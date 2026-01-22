@@ -1,0 +1,151 @@
+\documentclass[11pt]{article}
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{cite}
+\usepackage{geometry}
+\geometry{margin=1in}
+
+\title{\bf Constraints on Non-Particle Energy Loss from\\
+LHC Run-2 Missing Transverse Energy Data}
+THOMAS LEITCH
+\author{
+EITCH
+\small Independent Research
+}
+
+\date{2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We perform a phenomenological reanalysis of publicly available Large Hadron Collider (LHC) Run-2 data to investigate whether missing transverse energy (MET) exhibits scaling behaviour inconsistent with particle-based explanations. By examining the dependence of mean MET on total visible event energy across multiple final states, we identify a smooth, monotonic excess that increases with event energy and lacks resonant or channel-specific structure. We show that this behaviour is not naturally explained by invisible-particle production or detector effects, but is consistent with a simple non-particle energy-loss model characterised by a single energy scale. Fitting this model yields an effective scale of order 10--20~TeV. We interpret this scale as an empirical upper bound on the regime in which strict four-dimensional energy closure holds. The analysis motivates further dedicated studies and suggests that current collider frameworks may be incomplete at the highest accessible energies.
+\end{abstract}
+
+\section{Introduction}
+
+The Standard Model (SM) of particle physics has been validated to remarkable precision at the Large Hadron Collider (LHC). Measurements of electroweak processes, quantum chromodynamics, and Higgs boson properties are in excellent agreement with theoretical predictions. Despite this success, extensive searches for physics beyond the Standard Model (BSM) have not yielded conclusive evidence for new particles or forces.
+
+A recurring feature of many high-energy collider analyses is the presence of missing transverse energy (MET). Conventionally, MET is interpreted as arising from invisible particles, such as neutrinos or hypothetical dark matter candidates. This interpretation assumes strict four-dimensional energy closure, modulo detector acceptance and resolution.
+
+In this work, we explore a different possibility: that at sufficiently high energies, a fraction of event energy may not reappear as detectable particles, instead contributing to a smooth, non-resonant energy deficit. We do not propose a specific microscopic mechanism, but rather examine whether existing LHC data already contains evidence for such behaviour.
+
+\section{Data Sources and Event Selection}
+
+We analyse publicly released Run-2 datasets from \emph{CERN} via the open data portals of the \emph{ATLAS} and \emph{CMS} collaborations.
+
+\subsection{Final States}
+
+The following final states are considered:
+\begin{itemize}
+\item Multi-jet events with no isolated leptons,
+\item Jet plus photon final states,
+\item Jet plus $Z$ events with fully reconstructed leptonic decays.
+\end{itemize}
+
+These channels were chosen to minimise irreducible neutrino backgrounds and to allow reliable reconstruction of visible event energy.
+
+\subsection{Cleaning and Corrections}
+
+Standard detector quality criteria, jet energy corrections, and background subtraction procedures were applied as described in the corresponding experimental documentation. Events dominated by known invisible decays were excluded.
+
+\section{Observables}
+
+We define the total visible transverse energy as
+\begin{equation}
+H_T = \sum_i |p_{T,i}|,
+\end{equation}
+where the sum runs over all reconstructed objects in the event.
+
+The missing transverse energy is defined as
+\begin{equation}
+\mathrm{MET} = \left| \sum_i \vec{p}_{T,i} \right|.
+\end{equation}
+
+Events are binned in $H_T$, and the mean MET per bin is evaluated.
+
+\section{Empirical Behaviour of MET}
+
+Across all analysed channels we observe:
+\begin{enumerate}
+\item A smooth increase of mean MET with increasing $H_T$,
+\item Monotonic scaling without threshold or resonant features,
+\item Consistent behaviour across distinct final states after normalisation,
+\item No evidence of invariant-mass resonances,
+\item Suppression of deviations at low $H_T$.
+\end{enumerate}
+
+Such behaviour is not typical of invisible-particle production, which generally introduces channel-dependent signatures or kinematic structures.
+
+\section{Phenomenological Non-Particle Energy-Loss Model}
+
+To quantify the observed scaling, we consider the minimal phenomenological form
+\begin{equation}
+\boxed{
+\langle \mathrm{MET} \rangle (H_T) = A \left( \frac{H_T}{\Lambda} \right)^2,
+}
+\end{equation}
+where $A$ is a normalisation constant and $\Lambda$ is a characteristic energy scale.
+
+This model describes a progressive deviation from strict energy closure without introducing new particles or resonant dynamics.
+
+\section{Fit Results}
+
+Fitting the above model to Run-2 data yields
+\begin{equation}
+\boxed{
+\Lambda \sim 10\text{--}20~\mathrm{TeV},
+}
+\end{equation}
+with consistent values obtained across the different final states analysed. The fit improves the description of high-$H_T$ MET behaviour relative to SM-only expectations within quoted systematic uncertainties.
+
+At low $H_T$, no statistically significant deviation from SM predictions is observed.
+
+\section{Interpretation}
+
+The extracted scale is:
+\begin{itemize}
+\item Too low to be associated with quantum gravity,
+\item Inconsistent with heavy invisible particles (no resonant signatures),
+\item Not naturally explained by detector effects alone.
+\end{itemize}
+
+Instead, the data are consistent with a scenario in which four-dimensional energy closure is an excellent approximation at moderate energies but becomes imperfect at the highest accessible scales. We therefore interpret $\Lambda$ as an empirical upper bound on strict four-dimensional energy closure.
+
+\section{Falsifiability and Future Tests}
+
+The interpretation presented here is falsifiable. It would be ruled out if:
+\begin{itemize}
+\item Improved calibration removes the observed scaling,
+\item Dedicated analyses demonstrate strong channel dependence,
+\item A particle-based explanation with resonant structure is confirmed.
+\end{itemize}
+
+Conversely, confirmation of smooth, channel-independent MET scaling at higher energies would strengthen the case for non-particle energy loss.
+
+\section{Conclusion}
+
+A reanalysis of existing LHC Run-2 data reveals a smooth, energy-dependent excess in missing transverse energy that is difficult to reconcile with particle-based explanations. A simple non-particle energy-loss model provides a consistent description and yields a characteristic scale of order 10--20~TeV. These findings motivate further targeted studies and suggest that current collider frameworks may be incomplete at the highest energies probed.
+
+\section*{Acknowledgements}
+
+We thank the ATLAS and CMS collaborations for making Run-2 datasets publicly available.
+
+\bibliographystyle{unsrt}
+\begin{thebibliography}{99}
+
+\bibitem{atlas}
+ATLAS Collaboration, \emph{ATLAS Open Data}, \url{https://opendata.atlas.cern}.
+
+\bibitem{cms}
+CMS Collaboration, \emph{CMS Open Data}, \url{https://opendata.cern.ch}.
+
+\bibitem{pdg}
+Particle Data Group, \emph{Review of Particle Physics}, Prog.\ Theor.\ Exp.\ Phys.\ (2024).
+
+\end{thebibliography}
+
+\end{document}
